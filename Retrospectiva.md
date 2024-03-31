@@ -4,7 +4,7 @@
 
 El estado 3 no ha sido alcanzado (es decir, no se alcanzan todos los elementos de la lista de chequeo de dicho estado), por lo que nos encontramos en el estado 2. Los stakeholders han sido reconocidos y representados, habiendo definido las responsabilidades de estos y los grupos que serán clave. Además, se acordaron las responsabilidades de cada uno, sus representantes y la forma en que trabajarán. Por otro lado, a pesar de que los representantes han asistido al equipo y se recibió el feedback de las decisiones tomadas, falta comunicar los cambios solicitados.
 
-Se considera este como uno de los dos alphas prioritarios: para alcanzar el siguiente estado faltaría alcanzar todos los elementos de su lista de chequeo, de las cuales falta en específico solamente una que se mencionó anteriormente: (realizar y) comunicar los cambios realizados que surgieron tras la última presentación realizada el semestre pasado, en la cual se recibió feedback del proyecto hasta su última modificación. En concreto, el cambio realizado sería añadir al proyecto la búsqueda de insumos así como corregir ciertos errores, para posteriormente comunicar estos cambios mediante los medios de comunicación presentes con los stakeholders.
+Se considera este como uno de los dos alphas prioritarios: para alcanzar el siguiente estado faltaría alcanzar todos los elementos de su lista de chequeo, de los cuales falta en específico solamente uno que se mencionó anteriormente: (realizar y) comunicar los cambios realizados que surgieron tras la última presentación realizada el semestre pasado, en la cual se recibió feedback del proyecto hasta su última modificación. En concreto, el cambio realizado sería añadir al proyecto la búsqueda de insumos así como corregir ciertos errores, para posteriormente comunicar estos cambios mediante los medios de comunicación presentes con los stakeholders.
 
 ### Opportunity (Prioritario)
 
@@ -32,15 +32,15 @@ En el equipo, el estado actual corresponde al 0, debido a que en este nuevo seme
 
 Si es que se considera que no se ha encontrado un stakeholder que financie económicamente el proyecto, el estado actual en el que nos encontramos correspondería a 0, debido a que faltaría alcanzar dicho elemento de la lista de chequeo del primer estado. No obstante, los otros tres elementos del primer estado ("stakeholders aceptan que el sistema será producido", "usuarios identificados" y "oportunidad clara") sí fueron alcanzados.
 #
-# Riesgos identificados
+# Riesgos identificados (de mayor a menor exposición)
 
-### Estado de ocurrencia: Bajo
-### Impacto: Alto
-Un riesgo identificado es la incertidumbre del software OpenAI usado en el proyecto en el despliegue en producción, cuál riesgo es alto, ya que nuestro sistema depende del formato en que OpenAI nos da la información, si hay un leve cambio, nuestro sistema no funciona, por lo que el riesgo es alto, cabe mencionar que no es un problema concurrente, ya que en 50 pruebas nos ocurrió 1 o 2 veces, entonces la ocurrencia es baja. Pensamos en que obteniendo una versión más sofisticada que la gratuita de OpenAI(financiación) podría ser una medida que solucionaría este problema, por consiguiente el estado del riesgo está activo y no mitigado.
-#
 ### Estado de ocurrencia: Medio
 ### Impacto: Alto
 Algo que también conlleva un riesgo es la presencia de una interfaz complicada de entender, dado que se debe asumir que los usuarios de esta corresponden a personas sin mayores conocimientos técnicos. Esto podría afectar el objetivo de usar el sistema, por parte del cliente. Dependiendo de la complejidad por la cual se percibe la interfaz, el estado de ocurrencia es medio y el impacto es alto (en el peor caso, no permitiría usar el software para su objetivo principal). Medidas de mitigación corresponderían a simplificar la interfaz, conocer más a los usuarios y tanto recibir como aplicar el feedback entregado por ellos. El estado de este riesgo es activo y no mitigado, pues en la última presentación del proyecto realizado el semestre pasado se hizo notar de presencia de elementos en la interfaz que son complicados de entender y que por el momento, al no realizar cambios en el código del proyecto tras dicha presentación, no han sido eliminados.
+#
+### Estado de ocurrencia: Bajo
+### Impacto: Alto
+Un riesgo identificado es la incertidumbre del software OpenAI usado en el proyecto en el despliegue en producción, cuál riesgo es alto, ya que nuestro sistema depende del formato en que OpenAI nos da la información, si hay un leve cambio, nuestro sistema no funciona, por lo que el riesgo es alto, cabe mencionar que no es un problema concurrente, ya que en 50 pruebas nos ocurrió 1 o 2 veces, entonces la ocurrencia es baja. Pensamos en que obteniendo una versión más sofisticada que la gratuita de OpenAI(financiación) podría ser una medida que solucionaría este problema, por consiguiente el estado del riesgo está activo y no mitigado.
 #
 ### Estado de ocurrencia: Bajo
 ### Impacto: Medio
