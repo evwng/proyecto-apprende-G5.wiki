@@ -30,7 +30,7 @@ En el equipo, el estado actual corresponde al 0, debido a que en este nuevo seme
 
 ### Requirements
 
-Si es que se considera que no se ha encontrado un stakeholder que financie económicamente el proyecto, el estado actual correspondería a 0, debido a que faltaría alcanzar uno de los elementos de la lista de chequeo del primer estado.
+Si es que se considera que no se ha encontrado un stakeholder que financie económicamente el proyecto, el estado actual en el que nos encontramos correspondería a 0, debido a que faltaría alcanzar dicho elemento de la lista de chequeo del primer estado. No obstante, los otros tres elementos del primer estado ("stakeholders aceptan que el sistema será producido", "usuarios identificados" y "oportunidad clara") sí fueron alcanzados.
 #
 # Riesgos identificados
 
