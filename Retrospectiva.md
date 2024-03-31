@@ -30,7 +30,7 @@ En el equipo, el estado actual corresponde al 0, debido a que en este nuevo seme
 
 ### Requirements
 
-Si es que se considera que no se ha encontrado un stakeholder que financie económicamente el proyecto, el estado actual correspondería a 0, debido a que faltaría alcanzar uno de los elementos de la lista de chequeo del primer estado. No obstante, si es que se considera que el proyecto es realizado sin financiamiento económico, el stakeholder identificado para tal objetivo sería identificado como ninguno, por lo cual el estado actual corresponde al segundo. Esto último se debe a que faltaría alcanzar elementos de la lista de chequeo del tercer estado, tales como abordar conflictos que surgieron tras la última presentación realizada el semestre pasado.
+Si es que se considera que no se ha encontrado un stakeholder que financie económicamente el proyecto, el estado actual correspondería a 0, debido a que faltaría alcanzar uno de los elementos de la lista de chequeo del primer estado.
 #
 # Riesgos identificados
 
@@ -38,8 +38,8 @@ Si es que se considera que no se ha encontrado un stakeholder que financie econ�
 ### Impacto: Alto
 Un riesgo identificado es la incertidumbre del software OpenAI usado en el proyecto en el despliegue en producción, cuál riesgo es alto, ya que nuestro sistema depende del formato en que OpenAI nos da la información, si hay un leve cambio, nuestro sistema no funciona, por lo que el riesgo es alto, cabe mencionar que no es un problema concurrente, ya que en 50 pruebas nos ocurrió 1 o 2 veces, entonces la ocurrencia es baja. Pensamos en que obteniendo una versión más sofisticada que la gratuita de OpenAI(financiación) podría ser una medida que solucionaría este problema, por consiguiente el estado del riesgo está activo y no mitigado.
 #
-### Estado de ocurrencia: medio
-### Impacto: alto
+### Estado de ocurrencia: Medio
+### Impacto: Alto
 Algo que también conlleva un riesgo es la presencia de una interfaz complicada de entender, dado que se debe asumir que los usuarios de esta corresponden a personas sin mayores conocimientos técnicos. Esto podría afectar el objetivo de usar el sistema, por parte del cliente. Dependiendo de la complejidad por la cual se percibe la interfaz, el estado de ocurrencia es medio y el impacto es alto (en el peor caso, no permitiría usar el software para su objetivo principal). Medidas de mitigación corresponderían a simplificar la interfaz, conocer más a los usuarios y tanto recibir como aplicar el feedback entregado por ellos. El estado de este riesgo es activo y no mitigado, pues en la última presentación del proyecto realizado el semestre pasado se hizo notar de presencia de elementos en la interfaz que son complicados de entender y que por el momento, al no realizar cambios en el código del proyecto tras dicha presentación, no han sido eliminados.
 #
 ### Estado de ocurrencia: Bajo
