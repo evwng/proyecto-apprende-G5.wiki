@@ -1,4 +1,4 @@
-# proyecto apprende G5 wiki 2024-2
+# proyecto apprende G5 wiki 2024-1
 
 ### [Restrospectiva Hito 1](Retrospectiva)
 
