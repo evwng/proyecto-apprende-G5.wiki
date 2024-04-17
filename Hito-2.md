@@ -7,7 +7,7 @@
 * Filtrar talleristas con mejores evaluaciones que el resto.
 * Permitir actualizar el estado de contacto de cada tallerista en la búsqueda.
 
-#ACTORES RELEVANTES
+# ACTORES RELEVANTES
 
 * Trabajadores de Apprende.
 * Talleristas.
