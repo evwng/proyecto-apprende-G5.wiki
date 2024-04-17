@@ -1,0 +1,25 @@
+# OBJETIVOS Y CRITERIOS DE ÉXITO
+
+* Entregar una descripción de talleristas ideales y su contacto, junto a insumos necesarios para el taller.
+* Registrar el histórico de búsquedas, resultados y gestiones.
+* Reducir los tiempos de planificación de talleres.
+* Mostrar insumos económicos para abaratar costos.
+* Filtrar talleristas con mejores evaluaciones que el resto.
+* Permitir actualizar el estado de contacto de cada tallerista en la búsqueda.
+
+#ACTORES RELEVANTES
+
+* Trabajadores de Apprende.
+* Talleristas.
+* Fuentes de talleristas.
+* Fuentes de insumos.
+* Motores de búsqueda (OpenAI).
+
+# PROCESO DESCRITO POR EL CLIENTE
+
+El proceso principal implementado en Análisis y Diseño de Software 2023-2 corresponde a una aplicación web que mediante el uso de inteligencia artificial y web scrapping permite al usuario ingresar una descripción del taller que se desea realizar y retornar una lista de posibles talleristas e insumos que cumplan con su descripción. Adicionalmente, es complementado con un historial de búsquedas.
+
+La aplicación web se extiende en Ingeniería de Software 2024-1 en un proceso de tres partes:
+1. Registro de gestión al tallerista buscado, que permita identificar si la fuente de contacto ha sido visitada y es válida.
+2. Páginas únicas que permitan al tallerista subir una propuesta de taller, que deberían ser accedidas a través de un enlace único.
+3. Sistema para que un ejecutivo evalúe la propuesta de los talleristas.
