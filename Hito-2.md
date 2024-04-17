@@ -24,9 +24,9 @@ La aplicación web se extiende en Ingeniería de Software 2024-1 en un proceso d
 2. Sistema que permita al tallerista subir una propuesta de taller, que deberían ser direcciones accedidas a través de un enlace único.
 3. Sistema para que un ejecutivo evalúe la propuesta de los talleristas.
 
-# HISTORIAS DE USUARIO:
+# HISTORIAS DE USUARIO
 
 1. [Historia de usuario: Registro de gestión de talleristas](https://github.com/evwng/proyecto-apprende-G5/issues/4)
-2.
+2. [Historia de usuario: Filtro de historial de búsquedas por gestión de talleristas](https://github.com/evwng/proyecto-apprende-G5/issues/5)
 
 El registro de gestión de talleristas fue elegida como la historia de usuario adicional de mayor prioridad debido a que la segunda historia de usuario depende de ella. Además, corresponde a uno de los procesos a extender en el sistema mencionados por el cliente.
