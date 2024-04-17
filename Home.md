@@ -1,7 +1,7 @@
 # proyecto apprende G5 wiki 2024-1
 
 ### [Hito 1: Restrospectiva](Retrospectiva)
-### [Hito 2](Hito 2)
+### [Hito 2](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-2)
 
 ## Análisis y Diseño de Software 2023-2
 
