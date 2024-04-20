@@ -2,9 +2,7 @@
 
 ## [Actores relevantes](https://github.com/evwng/proyecto-apprende-G5/wiki/Actores-relevantes)
 
-## [Diagrama de contexto](https://github.com/evwng/proyecto-apprende-G5/wiki/Diagrama-de-Contexto)
-
-## [Modelo de dominio](https://github.com/evwng/proyecto-apprende-G5/wiki/Modelo-de-Dominio)
+## [Modelos y diagrama](https://github.com/evwng/proyecto-apprende-G5/blob/main/Modelos/Modelos.MD)
 
 ## [Proceso descrito por el cliente](https://github.com/evwng/proyecto-apprende-G5/wiki/Proceso-descrito-por-el-cliente)
 
