@@ -4,13 +4,15 @@ En el Hito 2 se desarrolló código para implementar la Historia de Usuario "Reg
 
 ### Casos de prueba
 
-En esta Historia de Usuario no se encontraron casos de prueba relevantes, debido a que son ingresadas a partir de elementos de despliegue de selección múltiples. Por lo tanto, todas las entradas son válidas.
+En esta Historia de Usuario no se encontraron casos de prueba relevantes, debido a que son ingresadas a partir de elementos de despliegue de selección múltiples. Por lo tanto, todas las entradas son válidas y no se realizan cambios en el código.
 
 ### Evaluación de arquitectura
 
 1. **Facilidad de operación**: en general, la interfaz es simple y con indicaciones claras.
 2. **Recuperación de fallos**: en general, al hacer uso de elementos de despliegue de selección múltiple no es posible incurrir en fallos. No obstante, de todas formas estos ya son manejados en el caso de mandar a la API un identificador de un objeto de la clase _tallerista_ no válido a través del retorno de un código de estatus 400 y un mensaje de error en la interfaz que lo indica.
 3. **Autorización**: al ser una página accedida por ejecutivos de Apprende, no existe problemas de autorización.
+
+Por lo tanto, no se realizan cambios en el código respecto a la evaluación de arquitectura.
 
 # [Historia de usuario: Propuesta de clase](https://github.com/evwng/proyecto-apprende-G5/issues/5)
 
@@ -32,3 +34,5 @@ Cabe destacar que en el código desarrollado se hacen uso de elementos tales com
 1. **Facilidad de operación**: en general, la interfaz es simple. Además, tiene indicaciones claras, si es accedida por las personas correctas (talleristas que han sido contactados).
 2. **Recuperación de fallos**: como fue mencionado anteriormente, solamente se puede incurrir en algún fallo si se ingresa un _id_tallerista_ no válido en la base de datos, lo cual se maneja retornando código de estatus 400 y un mensaje de error en la interfaz que lo indica.
 3. **Autorización**: ya que esta página es accedida por talleristas y es crucial impedir el acceso a las otras páginas, la barra de navegación se encuentra esconcida; por lo tanto, no resulta un problema la autorización.
+
+Por lo tanto, no se realizan cambios en el código respecto a la evaluación de arquitectura.
