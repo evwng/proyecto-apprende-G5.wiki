@@ -21,8 +21,10 @@ En el Hito 3 se desarrolló código para implementar la Historia de Usuario "Pro
 En el Hito 3 se evaluó como uno de los casos de prueba el método _crear_propuesta_.
 
 El método espera como entrada un objeto de la clase _propuesta_ y lo guarda en la base de datos para retornar:
+
 * Código de estatus 200, en caso de ser exitoso.
 * Código de estatus 400, en caso de fallar.
+
 Cabe destacar que en el código desarrollado se hacen uso de elementos tales como despliegue de selección múltiple y controles deslizantes que abarcan solamente entradas válidas y tienen un valor por defecto. Además, hay que tener en consideración que el atríbuto _descripcion_ es un string nulificable. Por lo tanto, el único atríbuto que puede causar algún fallo es _id_tallerista_. No obstante, al ingresar entradas válidas o inválidas, los resultados son los esperados, por lo que no se realizan cambios en el código respecto a los casos de prueba.
 
 ### Evaluación de arquitectura
