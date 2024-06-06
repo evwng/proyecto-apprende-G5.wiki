@@ -2,7 +2,7 @@
 
 ### [Hito 1: Retrospectiva](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-1:-Retrospectiva)
 ### [Hito 2](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-2)
-
+### [Hito 4](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-4)
 
 ## Análisis y Diseño de Software 2023-2
 
