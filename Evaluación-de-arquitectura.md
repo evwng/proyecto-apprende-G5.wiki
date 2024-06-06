@@ -7,7 +7,7 @@ Los usuarios del sistema, de los cuales se asume que no tienen mayores conocimie
 * **Atributo de calidad**: usabilidad.
 * **Decisión de arquitectura**: implementación de herramientas de retroalimentación inmediata y ayuda contextual.
 * **Trade-off**: costo y la complejidad de su implementación.
-* El diseño actual del proyecto **aborda en su mayoría** este concern, a través de una interfaz de usuario lo más simple posible y con nombres e indicaciones lo más claras posibles. Además, por ejemplo, se agregaron elementos tales como información sobre herramientas (tooltip) para ayudar al usuario.
+* El diseño actual del proyecto **aborda** este concern, a través de una interfaz de usuario lo más simple posible y con nombres e indicaciones lo más claras posibles. Además, por ejemplo, se agregaron elementos tales como información sobre herramientas (tooltip) para ayudar al usuario.
 
 ### Recuperación de fallos
 
