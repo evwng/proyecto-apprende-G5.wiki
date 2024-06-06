@@ -1,6 +1,6 @@
 # [Historia de usuario: registro de gestión de talleristas](https://github.com/evwng/proyecto-apprende-G5/issues/4)
 
-En el Hito 2 se desarrolló código para implementar la Historia de Usuario "Registro de gestión de talleristas", el cual se encuentra específicamente en el archivo /pages/gestion de talleristas.py.
+En el Hito 2 se desarrolló código para implementar la Historia de Usuario "Registro de gestión de talleristas", el cual se encuentra específicamente en el archivo [/pages/gestion de talleristas.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/pages/gestion%20de%20talleristas.py).
 
 ### Casos de prueba
 
@@ -16,7 +16,7 @@ Por lo tanto, no se realizan cambios en el código respecto a la evaluación de 
 
 # [Historia de usuario: Propuesta de clase](https://github.com/evwng/proyecto-apprende-G5/issues/5)
 
-En el Hito 3 se desarrolló código para implementar la Historia de Usuario "Propuesta de Clase", el cual se encuentra específicamente en el archivo /pages/subir propuesta de taller.py.
+En el Hito 3 se desarrolló código para implementar la Historia de Usuario "Propuesta de Clase", el cual se encuentra específicamente en el archivo [/pages/subir propuesta de taller.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/pages/subir%20propuesta%20de%20taller.py).
 
 ### Casos de prueba
 
