@@ -4,7 +4,7 @@ En el Hito 2 se desarrolló código para implementar la Historia de Usuario "Reg
 
 ### Casos de prueba
 
-En esta Historia de Usuario no se encontraron casos de prueba relevantes, debido a que son ingresadas a partir de elementos de despliegue de selección múltiples. Por lo tanto, todas las entradas son válidas y no se realizan cambios en el código.
+En esta Historia de Usuario no se encontraron casos de prueba relevantes, debido a que son ingresadas a partir de elementos de despliegue de selección múltiples. Por lo tanto, todas las entradas son válidas y no requiere cambios en el código.
 
 ### Evaluación de arquitectura
 
