@@ -6,8 +6,12 @@ Al inspeccionar el código realizado hasta el Hito 4 haciendo uso de Sonarqube, 
 * 6 problemas de severidad media, que corresponden a remover código comentado.
 * 6 problemas de severidad baja, que corresponden a renombrar clases para que coincidan con la convención de nombres de clases.
 
-A continuación, se abordarán los primeros 2 ítems, dado su severidad.
+A continuación, se abordarán los primeros 2 ítems, debido a que poseen mayor severidad.
 
 ### Issue 1: importar sólo nombres necesarios o importar módulo y luego usar sus miembros
+
+* Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)
+
+Este problema se encontraba en el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py)
 
 ### Issue 2: remover código comentado
