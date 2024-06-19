@@ -1,4 +1,4 @@
-* _Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)._
+* _Este problema se encuentra versionado en el archivo [inspections/inspection1/import module.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/inspection1/import%20module.png)._
 * _Este problema se puede visualizar completamente en [esta página](https://sonarcloud.io/project/issues?open=AZAmJtfbn5v6sAl_ps-y&id=evwng_proyecto-apprende-G5) de SonarCloud._
 
 Este problema se encuentra en el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py) 2 veces en total, debido a que se importan los siguientes 2 módulos de la forma:
