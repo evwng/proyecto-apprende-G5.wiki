@@ -10,7 +10,8 @@ A continuación, se abordarán los primeros 2 ítems, debido a que poseen mayor 
 
 ### Issue 1: importar sólo nombres necesarios o importar módulo y luego usar sus miembros
 
-* _Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)_
+* _Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)._
+* _Este problema se puede visualizar completamente en [esta página](https://sonarcloud.io/project/issues?open=AZAmJtfbn5v6sAl_ps-y&id=evwng_proyecto-apprende-G5) de SonarCloud._
 
 En el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py), 
 
