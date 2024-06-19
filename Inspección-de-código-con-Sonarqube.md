@@ -6,5 +6,6 @@ Al inspeccionar el código realizado hasta el Hito 4 haciendo uso de Sonarqube, 
 
 A continuación se abordarán los primeros 2 ítems, debido a que poseen mayor severidad.
 
-[Issue 1: importar sólo nombres necesarios o  importar módulo y luego usar sus miembros](https://github.com/evwng/proyecto-apprende-G5/wiki/Importar-s%C3%B3lo-nombres-necesarios-o-importar-m%C3%B3dulo-y-luego-usar-sus-miembros)
+# [Issue 1: importar sólo nombres necesarios o  importar módulo y luego usar sus miembros](https://github.com/evwng/proyecto-apprende-G5/wiki/Importar-s%C3%B3lo-nombres-necesarios-o-importar-m%C3%B3dulo-y-luego-usar-sus-miembros)
 
+# [Issue 2: remover código comentado](https://github.com/evwng/proyecto-apprende-G5/wiki/Remover-c%C3%B3digo-comentado)
