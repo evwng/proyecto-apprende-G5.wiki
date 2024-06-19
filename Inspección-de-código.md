@@ -1,1 +1,0 @@
-# Resultados de la inspección de código usando Sonarqube

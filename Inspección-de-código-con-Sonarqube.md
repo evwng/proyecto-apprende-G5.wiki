@@ -1,0 +1,1 @@
+# Resultados de la inspección de código
