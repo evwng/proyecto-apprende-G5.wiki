@@ -10,8 +10,8 @@ A continuación, se abordarán los primeros 2 ítems, debido a que poseen mayor 
 
 ### Issue 1: importar sólo nombres necesarios o importar módulo y luego usar sus miembros
 
-* Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)
+* _Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)_
 
-Este problema se encontraba en el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py)
+En el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py), 
 
 ### Issue 2: remover código comentado
