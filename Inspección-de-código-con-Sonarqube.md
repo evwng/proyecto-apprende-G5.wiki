@@ -13,6 +13,8 @@ A continuación, se abordarán los primeros 2 ítems, debido a que poseen mayor 
 * _Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)._
 * _Este problema se puede visualizar completamente en [esta página](https://sonarcloud.io/project/issues?open=AZAmJtfbn5v6sAl_ps-y&id=evwng_proyecto-apprende-G5) de SonarCloud._
 
-En el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py), 
+Este problema se encuentra en el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py) 2 veces, debido a que se importan 2 módulos de la siguiente manera:
+* `from crear_link import *`
+* `from scraper import *`
 
 ### Issue 2: remover código comentado
