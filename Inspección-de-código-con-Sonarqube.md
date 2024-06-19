@@ -1,5 +1,3 @@
-# Resultados de la inspección de código
-
 Al inspeccionar el código realizado hasta el Hito 4 haciendo uso de Sonarqube, se encontraron en total 14 problemas asociados a solamente un atributo de calidad: mantenibilidad. En particular:
 
 * 2 problemas de severidad alta, que corresponden a importar sólo nombres necesarios o importar módulo y luego usar sus miembros.
@@ -8,7 +6,7 @@ Al inspeccionar el código realizado hasta el Hito 4 haciendo uso de Sonarqube, 
 
 A continuación, se abordarán los primeros 2 ítems, debido a que poseen mayor severidad.
 
-### Issue 1: importar sólo nombres necesarios o importar módulo y luego usar sus miembros
+# Issue 1: importar sólo nombres necesarios o importar módulo y luego usar sus miembros
 
 * _Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)._
 * _Este problema se puede visualizar completamente en [esta página](https://sonarcloud.io/project/issues?open=AZAmJtfbn5v6sAl_ps-y&id=evwng_proyecto-apprende-G5) de SonarCloud._
@@ -27,7 +25,7 @@ Para arreglar el problema, se recomiendan las siguientes 2 soluciones:
 
 Se considerará la última recomendación. Dado el contexto del código, en ambas importaciones será necesario importar solamente una función de nombres único, por lo que la última recomendación reduce el número de líneas de código a modificar (solamente 2), lo que reduce la cantidad de errores.
 
-### Issue 2: remover código comentado
+# Issue 2: remover código comentado
 
 * _Este problema se encuentra versionado en el archivo [inspections/issue2.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue2.png)._
 * _Este problema se puede visualizar completamente en [esta página](https://sonarcloud.io/project/issues?open=AZAmJtfbn5v6sAl_ps-0&id=evwng_proyecto-apprende-G5) de SonarCloud._
