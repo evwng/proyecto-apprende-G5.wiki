@@ -22,7 +22,7 @@ De acuerdo a los resultados de la inspección, este es un problema de severidad 
 
 Para arreglar el problema, se recomiendan las siguientes 2 soluciones:
 
-* Reemplazarlo con _import nombre_modulo_ y acceder a los miembros del módulos usando `nombre_modulo.miembro`.
+* Reemplazarlo con `import nombre_modulo` y acceder a los miembros del módulos usando `nombre_modulo.miembro`.
 * Listar todos los nombres importados.
 
 ### Issue 2: remover código comentado
