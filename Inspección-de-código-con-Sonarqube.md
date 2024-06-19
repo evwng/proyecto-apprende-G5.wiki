@@ -13,7 +13,7 @@ A continuación, se abordarán los primeros 2 ítems, debido a que poseen mayor 
 * _Este problema se encuentra versionado en el archivo [inspections/issue1.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue1.png)._
 * _Este problema se puede visualizar completamente en [esta página](https://sonarcloud.io/project/issues?open=AZAmJtfbn5v6sAl_ps-y&id=evwng_proyecto-apprende-G5) de SonarCloud._
 
-Este problema se encuentra en el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py) 2 veces, debido a que se importan los siguientes 2 módulos de la forma:
+Este problema se encuentra en el archivo [api/main.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py) 2 veces en total, debido a que se importan los siguientes 2 módulos de la forma:
 
 * `from crear_link import *`
 * `from scraper import *`
@@ -25,4 +25,11 @@ Para arreglar el problema, se recomiendan las siguientes 2 soluciones:
 * Reemplazarlo con `import nombre_modulo` y acceder a los miembros del módulos usando `nombre_modulo.miembro`.
 * Listar todos los nombres importados.
 
+Se considerará la última recomendación. Dado el contexto del código, en ambas importaciones será necesario importar solamente una función de nombres único, por lo que la última recomendación reduce el número de líneas de código a modificar (solamente 2), lo que reduce la cantidad de errores.
+
 ### Issue 2: remover código comentado
+
+* _Este problema se encuentra versionado en el archivo [inspections/issue2.png](https://github.com/evwng/proyecto-apprende-G5/blob/main/inspections/issue2.png)._
+* _Este problema se puede visualizar completamente en [esta página](https://sonarcloud.io/project/issues?open=AZAmJtfbn5v6sAl_ps-0&id=evwng_proyecto-apprende-G5) de SonarCloud._
+
+Este problema se encuentra en los archivos [api/main,py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/main.py), [api/models.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/api/models.py) y [crear_link.py](https://github.com/evwng/proyecto-apprende-G5/blob/main/crear_link.py) 6 veces en total.
