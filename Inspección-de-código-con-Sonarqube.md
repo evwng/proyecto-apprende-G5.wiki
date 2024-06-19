@@ -1,5 +1,13 @@
 # Resultados de la inspección de código
 
-### Issue 1: importar sólo nombres necesarios o importar módulo y luego usar sus miembros.
+Al inspeccionar el código realizado hasta el Hito 4 haciendo uso de Sonarqube, se encontraron en total 14 problemas asociados a solamente un atributo de calidad: mantenibilidad. En particular:
 
-### Issue 2: remover código comentado.
+* 2 problemas de severidad alta, que corresponden a importar sólo nombres necesarios o importar módulo y luego usar sus miembros.
+* 6 problemas de severidad media, que corresponden a remover código comentado.
+* 6 problemas de severidad baja, que corresponden a renombrar clases para que coincidan con la convención de nombres de clases.
+
+A continuación, se abordarán los primeros 2 ítems, dado su severidad.
+
+### Issue 1: importar sólo nombres necesarios o importar módulo y luego usar sus miembros
+
+### Issue 2: remover código comentado
