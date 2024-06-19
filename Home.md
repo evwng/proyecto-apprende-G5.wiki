@@ -4,6 +4,7 @@
 ### [Hito 2](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-2)
 ### [Hito 3](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-3)
 ### [Hito 4](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-4)
+### [Hito 5](https://github.com/evwng/proyecto-apprende-G5/wiki/Hito-5)
 
 ## Análisis y Diseño de Software 2023-2
 
