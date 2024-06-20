@@ -1,0 +1,12 @@
+## Plan de pruebas
+Se diseño un [plan de pruebas de carga](https://github.com/evwng/proyecto-apprende-G5/blob/main/loadtests/test%20plan.jpg) compuesto de 3 pruebas a distintos Endpoints de la API, que consisten en:
+* HTTP GET Búsquedas, para solicitar la listas de búsquedas en el sistema.
+* HTTP PUT Talleristas, que modifica el estado de contacto de un tallerista.
+* HTTP GET Búsqueda por ID, que retorna los resultados de una búsqueda en particular.
+## Ejecución prueba
+### Contexto
+Para la realización de la prueba se definió un flujo de usuarios desde 500 hasta 4500 con saltos de 500 usuarios, utilizando siempre un lapsus de 15 segundos. La prueba que se llevo a cabo fue HTTP GET Búsquedas, obteniendo los resultados de tiempos de respuesta que se pueden observar en el siguiente [gráfico](https://github.com/evwng/proyecto-apprende-G5/blob/main/loadtests/response%20time.png).
+### Resultados
+A partir de los resultados nos percatamos que los tiempos de respuestas son muy bajos y se mantienen hasta llegar a 3000 usuarios, luego de esto empiezan a crecer los tiempos de forma mucho mas acelerada, obteniendo resultados con grandes variaciones desde 3500 usuarios, los cuales para efectos de la construcción del gráfico se promediaron. Ya con 4500 usuarios, en promedio se demora mas de 1 segundos en atender la solicitud, por lo que en principio este seria el limite del umbral de la cantidad de usuarios conectados simultáneamente, pero para ofrecer un servicio que no sobrepase el segundo en ningún caso, el máximo serian 3500 usuarios, ya que con los peores desempeños obtenidos se llego casi hasta 1 segundo.
+### Conclusión
+Como se puede apreciar, se obtuvieron los resultados esperados, logrando manejar un flujo alto de usuarios de manera satisfactoria y solo presentando problemas ante una demanda excesiva del servicio. En parte esto lo podemos atribuir a la complejidad de la consulta y la capacidad de procesar cada solicitud de la API, ya que en la medida que se aumentaban la cantidad de usuarios fue posible observar que el throughput aumentaba proporcionalmente, hasta finalmente llegar a los 3000 usuarios, punto a partir del cual el throughput comenzó a disminuir. Lo mismo ocurrió al mantener la tasa de clientes por unidad de tiempo, para distintos lapsus de tiempo y cantidad de usuarios, logrando manejar en tiempos adecuados alrededor de 220 [usuarios/segundo].
